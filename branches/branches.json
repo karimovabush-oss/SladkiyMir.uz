@@ -1,10 +1,34 @@
 {
   "branches": {
-    "1": { "name": "Филиал №1", "address": "", "mapUrl": "" },
-    "2": { "name": "Филиал №2", "address": "", "mapUrl": "" },
-    "3": { "name": "Филиал №3", "address": "", "mapUrl": "" },
-    "4": { "name": "Филиал №4", "address": "", "mapUrl": "" },
-    "5": { "name": "Филиал №5", "address": "", "mapUrl": "" },
-    "6": { "name": "Филиал №6", "address": "", "mapUrl": "" }
+    "1": {
+      "name": "Филиал №1",
+      "address": "Ташкент, ул. Паркент, 30В",
+      "mapUrl": "https://yandex.uz/maps/10335/tashkent/?ll=69.325598%2C41.314558&mode=poi&poi%5Bpoint%5D=69.325362%2C41.314691&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D224270076472&z=21"
+    },
+    "2": {
+      "name": "Филиал №2",
+      "address": "",
+      "mapUrl": ""
+    },
+    "3": {
+      "name": "Филиал №3",
+      "address": "",
+      "mapUrl": ""
+    },
+    "4": {
+      "name": "Филиал №4",
+      "address": "",
+      "mapUrl": ""
+    },
+    "5": {
+      "name": "Филиал №5",
+      "address": "",
+      "mapUrl": ""
+    },
+    "6": {
+      "name": "Филиал №6",
+      "address": "",
+      "mapUrl": ""
+    }
   }
 }
