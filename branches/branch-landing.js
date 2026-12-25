@@ -4,7 +4,7 @@ const ONLINE_SHOP_URL = "https://t.me/SladkiyMirUz_bot?startapp=promo";
 
 async function renderBranchPage() {
   const branchId = document.body.dataset.branch;
-  const configResponse = await fetch("../branches.json");
+  const configResponse = await fetch("../branches.json?v=branch-locations-2026-12-25");
   if (!configResponse.ok) throw new Error("Не удалось загрузить данные филиала");
   const config = await configResponse.json();
   const branch = config.branches[branchId];
