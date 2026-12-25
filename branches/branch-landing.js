@@ -1,5 +1,5 @@
 const INSTAGRAM_URL = "https://www.instagram.com/sladkiy_miruz/";
-const TELEGRAM_URL = "https://t.me/ILVIRAMAX";
+const TELEGRAM_URL = "https://t.me/SladkiyMirUz_bot?startapp=promo";
 
 async function renderBranchPage() {
   const branchId = document.body.dataset.branch;
